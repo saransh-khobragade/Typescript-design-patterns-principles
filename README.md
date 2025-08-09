@@ -6,6 +6,7 @@ Organized, runnable TypeScript examples covering software design principles and 
 - Principles (SOLID): `design-principles/solid/`
 - Principles (General): `design-principles/general/`
 - Patterns: `design-patterns/`
+- OOP: `oop/`
 
 ### Prerequisites
 - Node.js 16+
@@ -53,6 +54,18 @@ typescript/
       observer.ts
       command.ts
       template-method.ts
+  oop/
+    1-classes-and-objects.ts
+    2-encapsulation.ts
+    3-inheritance.ts
+    4-polymorphism.ts
+    5-abstraction-interfaces.ts
+    6-abstract-classes.ts
+    7-composition.ts
+    8-generics.ts
+    9-overriding-and-overloading.ts
+    10-access-modifiers.ts
+    11-getters-setters.ts
 ```
 
 ### Run examples
@@ -60,6 +73,7 @@ typescript/
   - `npx ts-node typescript/design-principles/solid/1-single-responsibility-principle.ts`
   - `npx ts-node typescript/design-principles/general/dry.ts`
   - `npx ts-node typescript/design-patterns/creational/factory-method.ts`
+  - `npx ts-node typescript/oop/1-classes-and-objects.ts`
 
 - Or compile then run:
   - `npx tsc --target ES2019 typescript/design-principles/solid/1-single-responsibility-principle.ts && node typescript/design-principles/solid/1-single-responsibility-principle.js`
